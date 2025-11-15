@@ -3,6 +3,6 @@
     <string name="full_name">Masalsky L.</string>
     <string name="title">Beginner Android Developer</string>
     <string name="phone">+8 (999) 999-99-99</string>
-    <string name="account">@leontoes</string>
+    <string name="account">\@leontoes</string>
     <string name="email">sccollab@gmail.com</string>
 </resources>
