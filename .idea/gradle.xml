@@ -17,6 +17,11 @@
             <option value="$PROJECT_DIR$/Task 4/composequadrant" />
             <option value="$PROJECT_DIR$/Task 4/happybirthday" />
             <option value="$PROJECT_DIR$/Task 4/taskmanager" />
+            <option value="$PROJECT_DIR$/Task 5" />
+            <option value="$PROJECT_DIR$/Task 5/artspace" />
+            <option value="$PROJECT_DIR$/Task 5/diceroller" />
+            <option value="$PROJECT_DIR$/Task 5/lemonade" />
+            <option value="$PROJECT_DIR$/Task 5/tipcalculator" />
           </set>
         </option>
       </GradleProjectSettings>

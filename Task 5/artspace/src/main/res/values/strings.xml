@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Art Space</string>
+    <string name="title1">\"Три богатыря\", Виктор Васнецов</string>
+    <string name="title2">\"Крик\", Эдвард Мунк</string>
+    <string name="title3">\"Возвращение блудного сына\", Рембрандт</string>
+    <string name="title4">\"Девочка с персиками\", Валентин Серов</string>
+    <string name="title5">\"Постоянство памяти\", Сальвадор Дали</string>
+    <string name="title6">\"Автопортрет\", Ван Гог</string>
+</resources>

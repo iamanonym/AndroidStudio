@@ -20,9 +20,7 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "Greeting Card"
-include(":Task 4:app")
-include(":Task 4:happybirthday")
-include(":Task 4:composearticle")
-include(":Task 4:taskmanager")
-include(":Task 4:composequadrant")
-include(":Task 4:businesscard")
+include(":Task 5:diceroller")
+include(":Task 5:lemonade")
+include(":Task 5:tipcalculator")
+include(":Task 5:artspace")
