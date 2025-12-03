@@ -10,15 +10,11 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
-            <option value="$PROJECT_DIR$/Task 5" />
-            <option value="$PROJECT_DIR$/Task 5/artspace" />
-            <option value="$PROJECT_DIR$/Task 5/diceroller" />
-            <option value="$PROJECT_DIR$/Task 5/lemonade" />
-            <option value="$PROJECT_DIR$/Task 5/tipcalculator" />
-            <option value="$PROJECT_DIR$/affirmations" />
-            <option value="$PROJECT_DIR$/superheroes" />
-            <option value="$PROJECT_DIR$/trainingcourses" />
-            <option value="$PROJECT_DIR$/woof" />
+            <option value="$PROJECT_DIR$/Task 6" />
+            <option value="$PROJECT_DIR$/Task 6/affirmations" />
+            <option value="$PROJECT_DIR$/Task 6/superheroes" />
+            <option value="$PROJECT_DIR$/Task 6/trainingcourses" />
+            <option value="$PROJECT_DIR$/Task 6/woof" />
           </set>
         </option>
       </GradleProjectSettings>
