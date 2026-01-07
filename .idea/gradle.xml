@@ -10,11 +10,14 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
-            <option value="$PROJECT_DIR$/Task 6" />
-            <option value="$PROJECT_DIR$/Task 6/affirmations" />
-            <option value="$PROJECT_DIR$/Task 6/superheroes" />
-            <option value="$PROJECT_DIR$/Task 6/trainingcourses" />
-            <option value="$PROJECT_DIR$/Task 6/woof" />
+            <option value="$PROJECT_DIR$/Task 7" />
+            <option value="$PROJECT_DIR$/Task 7/cupcake" />
+            <option value="$PROJECT_DIR$/dessertclicker" />
+            <option value="$PROJECT_DIR$/lunchtray" />
+            <option value="$PROJECT_DIR$/mycity" />
+            <option value="$PROJECT_DIR$/replyapp" />
+            <option value="$PROJECT_DIR$/sports" />
+            <option value="$PROJECT_DIR$/unscramble" />
           </set>
         </option>
       </GradleProjectSettings>
